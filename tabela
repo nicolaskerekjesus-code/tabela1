@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todos os Grupos da Copa</title>
+</head>
+<body>
+ 
+    <table border="5">
+    <tr>
+        <TD>GRUPO A</TD>
+        <td>GRUPO B</td>
+        <td>GRUPO C</td>
+        <td>GRUPO D</td>
+    </tr>
+    <tr>
+        <td>Canadá</td>
+        <td>Bósnia</td>
+        <td>Qatar</td>
+        <td>Suíça</td>
+    </tr>
+
+        
+        <tr><th>GRUPO C</th></tr>
+        <tr><td>Brasil</td></tr>
+        <tr><td>Marrocos</td></tr>
+        <tr><td>Haiti</td></tr>
+        <tr><td>Escócia</td></tr>
+>
+
+
+        <tr><th>GRUPO D</th></tr>
+        <tr><td>EUA</td></tr>
+        <tr><td>Paraguai</td></tr>
+        <tr><td>Austrália</td></tr>
+        <tr><td>Turquia</td></tr>
+
+        <tr><th>GRUPO E</th></tr>
+        <tr><td>Alemanha</td></tr>
+        <tr><td>Curaçao</td></tr>
+        <tr><td>Costa do M.</td></tr>
+        <tr><td>Equador</td></tr>
+
+
+
+        <tr><th>GRUPO F</th></tr>
+        <tr><td>Holanda</td></tr>
+        <tr><td>Japão</td></tr>
+        <tr><td>Suécia</td></tr>
+        <tr><td>Tunísia</td></tr>
+ 
+
+        <tr><th>GRUPO G</th></tr>
+        <tr><td>Bélgica</td></tr>
+        <tr><td>Egito</td></tr>
+        <tr><td>Irã</td></tr>
+        <tr><td>N. Zelândia</td></tr>
+    
+
+        <tr><th>GRUPO H</th></tr>
+        <tr><td>Espanha</td></tr>
+        <tr><td>Cabo Verde</td></tr>
+        <tr><td>Arábia Sa.</td></tr>
+        <tr><td>Uruguai</td></tr>
+
+
+        <tr><th>GRUPO I</th></tr>
+        <tr><td>França</td></tr>
+        <tr><td>Senegal</td></tr>
+        <tr><td>Iraque</td></tr>
+        <tr><td>Noruega</td></tr>
+    
+
+
+        <tr><th>GRUPO J</th></tr>
+        <tr><td>Argentina</td></tr>
+        <tr><td>Argélia</td></tr>
+        <tr><td>Áustria</td></tr>
+        <tr><td>Jordânia</td></tr>
+   
+
+   
+        <tr><th>GRUPO K</th></tr>
+        <tr><td>Portugal</td></tr>
+        <tr><td>RD Congo</td></tr>
+        <tr><td>Uzbequistão</td></tr>
+        <tr><td>Colômbia</td></tr>
+   
+
+  
+        <tr><th>GRUPO L</th></tr>
+        <tr><td>Inglaterra</td></tr>
+        <tr><td>Croácia</td></tr>
+        <tr><td>Gana</td></tr>
+        <tr><td>Panamá</td></tr>
+    </table>
+
+</body>
+</html>
